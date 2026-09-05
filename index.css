@@ -1,0 +1,319 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+/* ================= BODY ================= */
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color:#FAF5F6;
+    color: #2B2D42;
+    line-height: 1.6; 
+    overflow-x: hidden;
+}
+p{
+    line-height: 1.5; 
+}
+body.dark{
+    background:#121212;
+    color:white;
+}
+#themeBtn{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border: none;
+    position:fixed;
+    right:20px;
+    bottom:20px;
+}
+section{
+    padding: 1.5rem;
+    width: min(1100px, 92%); 
+    margin: auto; 
+}
+h4{
+    color: #FF4D8D;
+    font-size: 1rem;
+}
+h3, h4{
+    padding-bottom: 1rem;
+}
+/* ================= NAVBAR ================= */
+nav{
+    box-shadow: 0 8px 20px #00000014;
+    top: 0;
+    z-index: 1000;
+    background-color: #fef8f8d9;
+    backdrop-filter: blur(5px);
+     
+  }
+body.dark nav {
+    background-color: #1e1e22e6; /* Dark surface glassmorphism */
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.75rem;
+}
+nav li{
+    display: inline-block;
+    padding: 30px;
+}
+li a{
+    text-decoration: none;
+    color:#1f1f20;;
+    font-weight: 600;
+}
+nav ul li a:hover{
+    color:#FF4D8D;
+    font-size: 1.1rem;
+}
+body.dark nav ul li a {
+    color: #ffffff;
+}
+body.dark nav ul li a:hover {
+    color: #FF4D8D;
+}
+.logo{
+    margin-right:auto;
+    font-size:32px;
+    font-weight:700;
+    color:#2B2D42;
+}
+.logo span{
+    color:#ff4d8d;
+}
+body.dark .logo{
+    color: #ffffff;
+}
+ol{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+ul{
+    list-style: none;
+}
+/* ================= Image================= */
+.hero-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: min(1100px, 92%); 
+    margin: auto; 
+    padding: 2rem;
+}
+
+#profile img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+/* ================= GRIDS ================= */
+.grids{
+  color: #2B2D42;
+  padding: 1.5rem;
+  border-radius: 1.3rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 30px #0000000d;
+  border: 1px solid #0000000d;
+  background-color: white; 
+  transition: 0.3s ease;
+}
+.grids:hover { 
+    transform: translateY(-6px); 
+    box-shadow: 0 15px 35px #00000015; 
+}
+body.dark .grids {
+  background-color: #1e1e22e6;
+  border: none;
+  color: #ffffff;
+}
+/* ================= Skills ================= */
+.skills-section ol li{
+    height: 100px;
+    width: 100px;
+    gap: 1.3rem;
+} 
+.skills-section{
+    display: grid; 
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 1.2rem; 
+    margin-top: 2rem; 
+} 
+#skills{
+     scroll-margin-top: 120px;
+}
+/* ================= PROJECTS ================= */
+.project-section ol li {
+    width: 350px;
+    height: 350px;
+}
+.project-section ol {
+    gap: 4rem;
+}
+.project-section img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+/* ================= EDUCATION ================= */
+.education-section li{
+    height: 250px;
+    width: 350px;
+}
+/* ================= CERTIFICATE ================= */
+.awards-section img{
+    display: block;
+    margin: 0 auto;
+    max-height: 150px;
+    max-width: 300px;
+    object-fit: contain;
+}
+.awards-section li{
+    text-align: center;
+}
+/* ================= Button ================= */
+button{
+    background-color: #da475f;
+    height: 4rem;
+    width: 15%;
+    border-radius: 0.5rem;
+    border: none;
+    transition: 0.3s ease;
+}
+button a{
+    text-decoration: none;
+    color: #121212;
+}
+button:hover{
+    transform: translateY(-3px); 
+    opacity: 0.9; 
+    box-shadow: 0 8px 20px #DA475F40;
+}
+.contact{
+    background-color: #fcf9f9;
+    border: 2px solid #000000;
+}
+/* ================= FORM ================= */
+.contact-section {
+    box-sizing: border-box;
+    margin: 0 auto;
+    box-shadow: #e7cbcb;
+    text-align: center;
+}
+.contact-section label{
+    text-align: left; 
+    display: block;
+    padding-left: 20%;
+}
+form {
+    border: 2px solid #f6ececfc;
+    padding: 1.5rem;
+}
+form input {
+    width: 60%;
+    box-sizing: border-box; 
+    padding: 1rem 1.5rem; 
+    margin: 0 0 1.5rem 0; 
+    border: 1px solid #e2bebe; 
+    border-radius: 8px;     
+    font-size: 1rem;
+}
+/* ================= Footer ================= */
+footer{
+    color:white;
+    background-color: #f56f88;
+    text-align: center;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+ 
+}
+.footer-section ul li{
+    display: block;
+    text-align: left;
+}
+/* ================= VERY SMALL PHONES ================= */ 
+@media (max-width: 768px) {
+  nav ul, .hero-container, ol, .footer-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+  }
+
+  .skills-section {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #profile img {
+    width: 190px;
+    height: 190px;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    margin-left: 55px;
+  }
+}
+#menu {
+    display: none;
+    margin-left: auto;
+}
+@media (max-width: 768px) {
+    #menu {
+        display: block;
+        position: absolute;
+        left: 15px;
+        top: 15px;
+        width: 40px;
+        height: 40px;
+        z-index: 1001;
+        background-color: #f3ebed;;
+    }
+    nav ul {
+        display: none;
+        flex-direction: column;
+    }
+    nav ul.show {
+        display: flex;
+    }
+
+    nav li {
+        padding: 10px;
+    }
+    .logo {
+        margin: 0;
+    }
+}
+/* Fix Professional Skills cards on mobile */
+@media (max-width: 768px) {
+    #skills > ol {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    #skills > ol .grids {
+        width: 100%;
+        height: 180px;
+    }
+}
