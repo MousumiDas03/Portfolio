@@ -92,7 +92,8 @@ body.dark .logo{
     color: #ffffff;
 }
 ol{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 2rem;
     list-style: none;
 }
@@ -362,7 +363,7 @@ footer{
     border-radius: 8px;
     font-size: 1rem;
   }
-
+  
   /* 6. Footer */
   .footer-container {
     flex-direction: column;
