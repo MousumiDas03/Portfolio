@@ -169,9 +169,17 @@ body.dark .grids {
     display: block;
 }
 /* ================= EDUCATION ================= */
-.education-section li{
-    height: 250px;
-    width: 350px;
+.education-section ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.education-section li {
+    width: 100%;
+    height: auto;
+    min-height: 220px;
 }
 /* ================= CERTIFICATE ================= */
 .awards-section img{
