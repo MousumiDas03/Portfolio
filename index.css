@@ -313,17 +313,17 @@ footer{
     height: 190px;
   }
 
-  /* 3. Professional & Technical Skills */
+    /* 3. Professional & Technical Skills */
   #skills > ol {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1rem;
     width: 100%;
   }
+  #skills > ol li,
   #skills > ol .grids {
     width: 100%;
-    height: auto;
-    min-height: 170px;
+    height: 100%;
   }
   .skills-section {
     grid-template-columns: 1fr 1fr;
@@ -363,7 +363,7 @@ footer{
     border-radius: 8px;
     font-size: 1rem;
   }
-  
+
   /* 6. Footer */
   .footer-container {
     flex-direction: column;
